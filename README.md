@@ -58,7 +58,7 @@ L'entrepreneur d'abord, la technique au service du business.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/expertise-dark.svg">
-  <img src="assets/expertise-light.svg" alt="Entrepreneuriat, commercial, gestion de projet, réseau opérateur (Cisco IOS, MikroTik RouterOS, BGP, RPKI, IRR), infra et NOC (Proxmox, OpenStack, Zabbix, Grafana, NetBox, PowerDNS), hébergement et télécom, sécurité et PRA, outils et code (WHMCS, Stripe, Keycloak, Go, PHP)" width="100%">
+  <img src="assets/expertise-light.svg" alt="Entrepreneuriat, commercial, gestion de projet, réseau opérateur (Arista EOS, Cisco IOS, MikroTik RouterOS, BGP, RPKI, IRR), infra et NOC (Proxmox, OpenStack, Zabbix, Grafana, NetBox, PowerDNS), hébergement et télécom, sécurité et PRA, outils et code (WHMCS, Stripe, Keycloak, Go, PHP)" width="100%">
 </picture>
 
 <picture>
