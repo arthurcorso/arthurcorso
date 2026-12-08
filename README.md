@@ -56,16 +56,10 @@ Une entreprise, un SaaS, un média, deux associations. Tout part de la même obs
 
 L'entrepreneur d'abord, la technique au service du business.
 
-| | Domaine | Détail |
-| :-- | :-- | :-- |
-| `/01` | **Entrepreneuriat** | Création et pilotage de société · Offre et tarification · Facturation |
-| `/02` | **Commercial** | Prospection B2B · Lancement d'un média · Modèle par abonnement |
-| `/03` | **Gestion de projet** | Chef de projet · Planification · Coordination d'équipe |
-| `/04` | **Réseau opérateur** | Ressources RIR · BGP (BIRD, FRRouting, VyOS) · RPKI (Routinator, Krill) · IRR (bgpq4, IRRd) · PeeringDB · Cisco IOS · MikroTik RouterOS |
-| `/05` | **Infra et NOC** | Proxmox · OpenStack · Datacenter · LibreNMS · Zabbix · Grafana et Prometheus · NetBox · PowerDNS |
-| `/06` | **Hébergement et télécom** | Virtualizor · SolusVM · Pterodactyl · cPanel · Plesk · DirectAdmin · Asterisk et FreePBX |
-| `/07` | **Sécurité et PRA** | FastNetMon · CrowdSec · Wazuh · Proxmox Backup · Veeam · PRA/PCA |
-| `/08` | **Outils et code** | WHMCS (modules, SSO) · Stripe · Ghost · Keycloak · n8n · Go · PHP |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/expertise-dark.svg">
+  <img src="assets/expertise-light.svg" alt="Entrepreneuriat, commercial, gestion de projet, réseau opérateur (Cisco IOS, MikroTik RouterOS, BGP, RPKI, IRR), infra et NOC (Proxmox, OpenStack, Zabbix, Grafana, NetBox, PowerDNS), hébergement et télécom, sécurité et PRA, outils et code (WHMCS, Stripe, Keycloak, Go, PHP)" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-04-dark.svg">
