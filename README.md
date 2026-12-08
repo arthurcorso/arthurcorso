@@ -1,21 +1,113 @@
-<h1 align="center">Salut 👋, je suis Arthur</h1>
-<h3 align="center">Je me développe dans l'informatique, systèmes et réseaux</h3>
+<a href="https://arthur-corcessin.fr">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Arthur Corcessin, entrepreneur, fondateur de CorceLink" width="100%">
+</picture>
+</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.svg">
+  <img src="assets/marquee-light.svg" alt="Entreprendre, construire, opérer, durer" width="100%">
+</picture>
 
-# 💫 About Me:
-- 🔭 Je travaille actuellement sur divers projets
+<p align="center">
+  <a href="https://arthur-corcessin.fr"><code>SITE</code></a>&nbsp;&nbsp;
+  <a href="https://www.corcelink.fr"><code>CORCELINK</code></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/arthur-corcessin/"><code>LINKEDIN</code></a>&nbsp;&nbsp;
+  <a href="https://arthur-corcessin.fr/assets/cv-arthur-corcessin.pdf"><code>CV</code></a>
+</p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-01-dark.svg">
+  <img src="assets/section-01-light.svg" alt="01 À propos" width="100%">
+</picture>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/arthur-corcessin/) 
+J'entreprends depuis mes 12 ans. La technique est mon outil ; ce que je construis, ce sont des entreprises.
 
-# 💻 Tech Stack:
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AdonisJS](https://img.shields.io/badge/adonisjs-%23220052.svg?style=for-the-badge&logo=adonisjs&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=InfluxDB&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Plex](https://img.shields.io/badge/plex-%23E5A00D.svg?style=for-the-badge&logo=plex&logoColor=white) ![Pi-Hole](https://img.shields.io/badge/pihole-%2396060C.svg?style=for-the-badge&logo=pi-hole&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Ubiquiti](https://img.shields.io/badge/ubiquiti-%230559C9.svg?style=for-the-badge&logo=ubiquiti&logoColor=white) ![Wireguard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=arthurcorso&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=arthurcorso&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=arthurcorso&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+J'ai fondé **CorceLink** à Lyon en janvier 2026. C'est un opérateur de communications électroniques avec son propre réseau (AS199863) et ses datacenters, qui accompagne les entreprises de l'infogérance au cloud souverain.
 
----
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=arthurcorso&label=Profile%20views&color=7C00FF&style=for-the-badge" alt="arthurcorso" /> </p>
+Sous la même bannière, j'édite **Neyte** et j'ai lancé le média **0ctet**. J'apprends pour appliquer tout de suite : chaque compétence nouvelle doit servir directement mes entreprises.
 
+> *« Construire des entreprises utiles et durables. Ne dépendre de personne, et être celui sur qui l'on peut compter. »*
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="12 ans : premier projet. 2026 : création de CorceLink. 3 marques lancées. AS199863 : réseau en propre." width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-02-dark.svg">
+  <img src="assets/section-02-light.svg" alt="02 Projets" width="100%">
+</picture>
+
+Une entreprise, un SaaS, un média, deux associations. Tout part de la même obsession : bâtir des choses utiles, qui durent.
+
+| N° | Projet | En bref | Mon rôle |
+| :-- | :-- | :-- | :-- |
+| `01` | **[CorceLink](https://www.corcelink.fr)**<br>Opérateur et hébergeur | Opérateur de communications électroniques basé à Lyon, avec réseau et datacenters en propre. Infogérance, télécom, hébergement, VPS et serveurs dédiés, colocation, sauvegarde, PRA/PCA, cloud public. | Président et fondateur, depuis 2026 |
+| `02` | **[Neyte](https://neyte.fr)**<br>SaaS · Notes de frais | On photographie un justificatif, Neyte lit le montant, la TVA, le marchand et la date, puis l'envoie en validation. Données hébergées en UE. | Fondateur, produit |
+| `03` | **[0ctet](https://0ctet.fr)**<br>Média tech indépendant | Le média tech qui prend le temps d'expliquer, pas d'affoler. Francophone, financé par ses lecteurs. | Fondateur, rédaction |
+| `04` | **[Zenyx](https://www.zenyx.eu)**<br>Hébergeur associatif | L'hébergement à prix coûtant, sans actionnaires. VPS, web, services réseau et colocation sur une infrastructure en propre. | Administrateur, bureau et infra |
+| `05` | **HwHost**<br>Hébergeur associatif | VPS, hébergement web et serveurs de jeux, avec un PoP à Lyon et son propre numéro d'AS (AS215144). | Vice-président, de 2021 à mars 2025 |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-03-dark.svg">
+  <img src="assets/section-03-light.svg" alt="03 Expertise" width="100%">
+</picture>
+
+L'entrepreneur d'abord, la technique au service du business.
+
+| | Domaine | Détail |
+| :-- | :-- | :-- |
+| `/01` | **Entrepreneuriat** | Création et pilotage de société · Offre et tarification · Facturation |
+| `/02` | **Commercial** | Prospection B2B · Lancement d'un média · Modèle par abonnement |
+| `/03` | **Gestion de projet** | Chef de projet · Planification · Coordination d'équipe |
+| `/04` | **Réseau opérateur** | Ressources RIR · BGP (BIRD, FRRouting, VyOS) · RPKI (Routinator, Krill) · IRR (bgpq4, IRRd) · PeeringDB · Cisco IOS · MikroTik RouterOS |
+| `/05` | **Infra et NOC** | Proxmox · OpenStack · Datacenter · LibreNMS · Zabbix · Grafana et Prometheus · NetBox · PowerDNS |
+| `/06` | **Hébergement et télécom** | Virtualizor · SolusVM · Pterodactyl · cPanel · Plesk · DirectAdmin · Asterisk et FreePBX |
+| `/07` | **Sécurité et PRA** | FastNetMon · CrowdSec · Wazuh · Proxmox Backup · Veeam · PRA/PCA |
+| `/08` | **Outils et code** | WHMCS (modules, SSO) · Stripe · Ghost · Keycloak · n8n · Go · PHP |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-04-dark.svg">
+  <img src="assets/section-04-light.svg" alt="04 Parcours" width="100%">
+</picture>
+
+| Période | Étape |
+| :-- | :-- |
+| `DEPUIS 2026` | **BUT Réseaux et Télécommunications**, IUT d'Auxerre<br>Chef de projet sur HostYourAsso : hébergement web, noms de domaine et boîtes mail pour les associations étudiantes. |
+| `2026` | **Administrateur, Zenyx**<br>Membre du bureau, en charge de l'infrastructure jusqu'aux interventions en datacenter à Paris. |
+| `2026` | **Neyte et 0ctet**<br>Édition d'un SaaS de notes de frais et lancement d'un média tech indépendant financé par abonnement. |
+| `JANV. 2026` | **Création de CorceLink**<br>SASU immatriculée à Lyon. Réseau propre (AS199863), datacenters, espace client et provisionnement automatisé. |
+| `2021 À 2025` | **Vice-président, HwHost**<br>Ma première expérience de direction d'une structure d'hébergement. |
+| `À 12 ANS` | **Premiers pas d'entrepreneur**<br>Depuis, j'apprends pour appliquer tout de suite. |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-05-dark.svg">
+  <img src="assets/section-05-light.svg" alt="05 GitHub" width="100%">
+</picture>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=arthurcorso&locale=fr&border_radius=0&background=0D0D0D&border=ECEAE4&stroke=ECEAE4&ring=ECEAE4&fire=ECEAE4&currStreakNum=ECEAE4&sideNums=ECEAE4&currStreakLabel=ECEAE4&sideLabels=ECEAE4&dates=ECEAE4">
+  <img src="https://streak-stats.demolab.com/?user=arthurcorso&locale=fr&border_radius=0&background=ECEAE4&border=0D0D0D&stroke=0D0D0D&ring=0D0D0D&fire=0D0D0D&currStreakNum=0D0D0D&sideNums=0D0D0D&currStreakLabel=0D0D0D&sideLabels=0D0D0D&dates=0D0D0D" alt="Série de contributions GitHub">
+</picture>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-06-dark.svg">
+  <img src="assets/section-06-light.svg" alt="06 Contact" width="100%">
+</picture>
+
+<a href="https://arthur-corcessin.fr/#contact">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
+  <img src="assets/contact-light.svg" alt="Parlons ensemble" width="100%">
+</picture>
+</a>
+
+<p align="center">
+  <a href="https://arthur-corcessin.fr/#contact"><code>ME CONTACTER</code></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/arthur-corcessin/"><code>LINKEDIN</code></a>&nbsp;&nbsp;
+  <a href="https://www.corcelink.fr"><code>CORCELINK</code></a>&nbsp;&nbsp;
+  <a href="https://0ctet.fr"><code>0CTET</code></a>
+</p>
