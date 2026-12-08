@@ -1,10 +1,14 @@
 <a href="https://arthur-corcessin.fr">
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/hero-dark-m.svg">
+  <source media="(max-width: 640px)" srcset="assets/hero-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <img src="assets/hero-light.svg" alt="Arthur Corcessin, entrepreneur, fondateur de CorceLink" width="100%">
 </picture>
 </a>
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/marquee-dark-m.svg">
+  <source media="(max-width: 640px)" srcset="assets/marquee-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.svg">
   <img src="assets/marquee-light.svg" alt="Entreprendre, construire, opérer, durer" width="100%">
 </picture>
@@ -17,6 +21,8 @@
 </p>
 
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/section-01-dark-m.svg">
+  <source media="(max-width: 640px)" srcset="assets/section-01-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-01-dark.svg">
   <img src="assets/section-01-light.svg" alt="01 À propos" width="100%">
 </picture>
@@ -30,11 +36,15 @@ Sous la même bannière, j'édite **Neyte** et j'ai lancé le média **0ctet**. 
 > *« Construire des entreprises utiles et durables. Ne dépendre de personne, et être celui sur qui l'on peut compter. »*
 
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/stats-dark-m.svg">
+  <source media="(max-width: 640px)" srcset="assets/stats-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
   <img src="assets/stats-light.svg" alt="12 ans : premier projet. 2026 : création de CorceLink. 3 marques lancées. AS199863 : réseau en propre." width="100%">
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/section-02-dark-m.svg">
+  <source media="(max-width: 640px)" srcset="assets/section-02-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-02-dark.svg">
   <img src="assets/section-02-light.svg" alt="02 Projets" width="100%">
 </picture>
@@ -50,6 +60,8 @@ Une entreprise, un SaaS, un média, deux associations. Tout part de la même obs
 | `05` | **HwHost**<br>Hébergeur associatif | VPS, hébergement web et serveurs de jeux, avec un PoP à Lyon et son propre numéro d'AS (AS215144). | Vice-président, de 2021 à mars 2025 |
 
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/section-03-dark-m.svg">
+  <source media="(max-width: 640px)" srcset="assets/section-03-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-03-dark.svg">
   <img src="assets/section-03-light.svg" alt="03 Expertise" width="100%">
 </picture>
@@ -57,11 +69,15 @@ Une entreprise, un SaaS, un média, deux associations. Tout part de la même obs
 L'entrepreneur d'abord, la technique au service du business.
 
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/expertise-dark-m.svg">
+  <source media="(max-width: 640px)" srcset="assets/expertise-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/expertise-dark.svg">
   <img src="assets/expertise-light.svg" alt="Entrepreneuriat, commercial, gestion de projet, réseau opérateur (Arista EOS, Cisco IOS, MikroTik RouterOS, BGP, RPKI, IRR), infra et NOC (Proxmox, OpenStack, Zabbix, Grafana, NetBox, PowerDNS), hébergement et télécom, sécurité et PRA, outils et code (WHMCS, Stripe, Keycloak, Go, PHP)" width="100%">
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/section-04-dark-m.svg">
+  <source media="(max-width: 640px)" srcset="assets/section-04-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-04-dark.svg">
   <img src="assets/section-04-light.svg" alt="04 Parcours" width="100%">
 </picture>
@@ -76,6 +92,8 @@ L'entrepreneur d'abord, la technique au service du business.
 | `À 12 ANS` | **Premiers pas d'entrepreneur**<br>Depuis, j'apprends pour appliquer tout de suite. |
 
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/section-05-dark-m.svg">
+  <source media="(max-width: 640px)" srcset="assets/section-05-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-05-dark.svg">
   <img src="assets/section-05-light.svg" alt="05 GitHub" width="100%">
 </picture>
@@ -88,12 +106,16 @@ L'entrepreneur d'abord, la technique au service du business.
 </p>
 
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/section-06-dark-m.svg">
+  <source media="(max-width: 640px)" srcset="assets/section-06-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-06-dark.svg">
   <img src="assets/section-06-light.svg" alt="06 Contact" width="100%">
 </picture>
 
 <a href="https://arthur-corcessin.fr/#contact">
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/contact-dark-m.svg">
+  <source media="(max-width: 640px)" srcset="assets/contact-light-m.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
   <img src="assets/contact-light.svg" alt="Parlons ensemble" width="100%">
 </picture>
